@@ -27,6 +27,15 @@
     100% { transform: scaleX(1); }
 }
 
+@keyframes fade-video {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
 /* FONTS */
 
 @font-face {
@@ -141,9 +150,11 @@ ol, ul {
 }
 
 .video-hero {
+    position: relative;
     width: 100%;
     height: calc(100vh - 4rem);
     overflow: hidden;
+    z-index: 0;
 }
 
 .video-hero video {
@@ -151,6 +162,24 @@ ol, ul {
     height: 100%;
     object-fit: cover;
     display: block;
+}
+
+.video-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #000000
+    );
+
+    animation: fade-video 1ms linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 400px;
 }
 
 /******************************** CARDS ********************************/
@@ -236,6 +265,7 @@ ol, ul {
 .navbar.sticky {
     position: sticky;
     top: 0;
+    z-index: 100;
 }
 
 .navbar.animated {
