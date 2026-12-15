@@ -5,7 +5,7 @@
         box-shadow: 0 1px 1px #ffffff00;
     }
     to {
-        background-color: #000000b0;
+        background-color: #450000c6;
         box-shadow: 0 1px 1px #00000044
     }
 }
@@ -90,12 +90,12 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 a {
-    color: #83d8f8;
+    color: #21EBEC;
     text-underline-offset: 0.2rem;
 }
 
 a:hover {
-    color: #bdeaff;
+    color: #FF0000;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -233,12 +233,12 @@ ol, ul {
     align-items: center;
     justify-content: space-between;
     min-height: 4rem;
-    
+    position: relative;
 }
 
 .navbar .brand {
-    width: 45px;
-    height: 45px;
+    width: 60px;
+    height: 60px;
 
     mask: url('Brand.svg') center / contain no-repeat;
 
@@ -252,7 +252,18 @@ ol, ul {
 
 .navbar .nav-links {
     display: flex;
+    align-items: center;
+    justify-content: center;
     gap: 1.5rem;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-weight: 700;
+    font-size: 25px;
+    font-style: italic;
+    white-space: nowrap;
 }
 
 /******************************** CAROUSEL ********************************/
