@@ -19,6 +19,16 @@
     }
 }
 
+@keyframes spin-coin {
+    0%   { transform: scaleX(1); }
+    25%  { transform: scaleX(0); }
+    50%  { transform: scaleX(-1); }
+    75%  { transform: scaleX(0); }
+    100% { transform: scaleX(1); }
+}
+
+/* FONTS */
+
 @font-face {
     font-family: 'Futura';
     src: url('fonts/FuturaCyrillicLight.ttf') format('truetype');
@@ -76,7 +86,7 @@
 }
 
 body {
-    background-color: #12191f;
+    background-color: #000000;
     color: #e8edf8;
 
     font-family: 'Futura', sans-serif;
@@ -128,6 +138,19 @@ ol, ul {
     
     padding-block: 3rem;
     border-bottom: 1px solid #718493;
+}
+
+.video-hero {
+    width: 100%;
+    height: calc(100vh - 4rem);
+    overflow: hidden;
+}
+
+.video-hero video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 /******************************** CARDS ********************************/
@@ -222,10 +245,13 @@ ol, ul {
 }
 
 .navbar.animated .brand {
-    transform-origin: left center;
-    animation: shrink-brand 1ms linear both;
-    animation-timeline: scroll();
-    animation-range: 0 400px;
+    transform-origin: center;
+
+    animation: spin-coin 3s linear infinite,
+            shrink-brand 1ms linear both;
+
+    animation-timeline: auto, scroll();
+    animation-range: normal, 0px 400px;
 }
 
 .navbar .nav-layout {
@@ -244,6 +270,8 @@ ol, ul {
 
     background-color: #21EBEC;
     transition: background-color 0.3s ease;
+
+    animation: spin-coin 3s linear infinite;
 }
 
 .navbar .brand:hover {
