@@ -1,4 +1,23 @@
 /* KEYFRAMES */
+
+@keyframes page-exit {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes page-enter {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
 @keyframes lighten-navbar {
     from {
         background-color: #000000;
@@ -413,4 +432,127 @@ ol, ul {
 .dots a:target-current {
     background-color: transparent;
     border: 2px solid #bdeaff;
+}
+
+/******************************** BIOGRAPHY ********************************/
+
+.biography {
+    background: radial-gradient(
+        ellipse at 20% 50%,
+        #0a3333,
+        #042020 55%,
+        #000000 100%
+            );
+    color: white;
+    height: calc(100dvh - 4rem);
+
+    display: flex;
+    flex-direction: column;
+    padding: 20px 5%;
+}
+
+.biography h1 {
+    font-size: 3rem;
+    text-align: center;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.biography p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    color: #b8caca;
+}
+
+.biography .carousel {
+    flex: 1;
+    min-height: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+}
+
+.biography .carousel .slide {
+    background-color: transparent;
+    color: #e8edf8;
+    height: 100%;
+    min-width: 0;
+    padding: 20px 0;
+}
+
+.biography-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.biography-content video {
+    height: 100%;
+    width: auto;
+    max-height: 550px;
+    max-width: 40%;
+
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 30px;
+
+    flex-shrink: 0;
+}
+
+.biography-text {
+    flex: 1;
+    min-width: 0;
+    max-height: 100%;
+    overflow-y: auto;
+    max-width: 60ch;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.biography-text h2 {
+    color: #21EBEC;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.biography .dots {
+    flex-shrink: 0;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.biography .dots a {
+    background-color: #21EBEC;
+}
+
+.biography .dots a:hover {
+    background-color: #FF0000;
+}
+
+.biography .dots a:target-current {
+    background-color: transparent;
+    border: 2px solid #21EBEC;
+}
+
+/******************************** PAGE TRANSITIONS ********************************/
+
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-group(root) {
+    animation-duration: 500ms;
+}
+
+::view-transition-old(root) {
+    animation: none;
+    mix-blend-mode: normal;
+}
+
+::view-transition-new(root) {
+    animation: page-enter 500ms ease-in-out both;
+    mix-blend-mode: normal;
 }
