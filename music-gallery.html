@@ -1,127 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 
-    <title>Slayyyter Museum Main Page</title>
+    <title>Slayyyter Museum - Music Gallery</title>
 </head>
 
 <body>
 
-
+    <!-- NAVIGATION BAR -->
 
     <nav class="navbar sticky animated">
+
         <div class="container nav-layout">
-    <a class="brand" href="Main Page.html" aria-label="Home"></a>
-    </a>
+
+            <a class="brand" href="Main Page.html" aria-label="Home"></a>
 
             <div class="nav-links">
-<a href="biography.html">Biography</a>
-<a href="music-gallery.html">Music Gallery</a>
-<a href="discography.html">Discography</a>
-<a href="gallery.html">Gallery</a>
+                <a href="biography.html">Biography</a>
+                <a href="music-gallery.html">Music Gallery</a>
+                <a href="discography.html">Discography</a>
+                <a href="gallery.html">Gallery</a>
             </div>
+
         </div>
+
     </nav>
 
-<section id="music-gallery" class="music-gallery">
+    <section id="music-gallery" class="music-gallery">
 
+        <!-- ERA NAVIGATION -->
 
-    <div class="era-navigation">
+        <div class="era-navigation">
 
-        <a href="#early-era" class="era-tab active">
-            <h2>2018-19</h2>
-            <span>Early Era</span>
-        </a>
+            <a href="#early-era" class="era-tab active">
+                <h2>2018-19</h2>
+                <span>Early Era</span>
+            </a>
 
-        <a href="#troubled-paradise" class="era-tab">
-            <h2>2021</h2>
-            <span>Troubled Paradise</span>
-        </a>
+            <a href="#troubled-paradise" class="era-tab">
+                <h2>2021</h2>
+                <span>Troubled Paradise</span>
+            </a>
 
-        <a href="#hollywood-era" class="era-tab">
-            <h2>2023</h2>
-            <span>Hollywood Era</span>
-        </a>
+            <a href="#hollywood-era" class="era-tab">
+                <h2>2023</h2>
+                <span>Hollywood Era</span>
+            </a>
 
-        <a href="#worst-girl" class="era-tab">
-            <h2>2026</h2>
-            <span>WOR$T GIRL</span>
-        </a>
-
-    </div>
-
-
-    <div class="era-search">
-        <input type="search"
-            placeholder="Search an Era, Year, Place"
-            aria-label="Search music eras">
-    </div>
-
-
-    <article id="early-era" class="era-chapter">
-
-        <div class="era-intro">
-
-            <div class="era-text">
-
-                <span class="chapter-label">Chapter 01</span>
-
-                <h1>The Early Era</h1>
-
-                <p>
-                    Before the glamour and the spotlight,
-                    Slayyyter began creating music independently,
-                    developing a distinctive sound inspired by
-                    internet culture, Y2K aesthetics and
-                    electronic pop.
-                </p>
-
-                <div class="era-details">
-                    <span>Kirkwood, Missouri</span>
-                    <span>2018</span>
-                </div>
-
-            </div>
-
-            <img src="early-era.jpg"
-                alt="Slayyyter during her early era"
-                class="era-image">
+            <a href="#worst-girl" class="era-tab">
+                <h2>2026</h2>
+                <span>WOR$T GIRL</span>
+            </a>
 
         </div>
 
-        <div class="era-timeline">
+        <!-- SEARCH BAR -->
 
-            <div class="timeline-item">
+        <div class="era-search">
 
-                <h2 class="timeline-year">2018</h2>
+            <input type="search"
+                id="eraSearch"
+                placeholder="Search an Era, Year, Place"
+                aria-label="Search music eras">
 
-                <div class="timeline-marker">
-                    <span>☆</span>
+        </div>
+
+        <p id="no-results" role="status" hidden>
+            No matching eras found.
+        </p>
+
+        <!-- CHAPTER 01 - EARLY ERA -->
+
+        <article id="early-era" class="era-chapter">
+
+            <div class="era-intro">
+
+                <div class="era-text">
+
+                    <span class="chapter-label">Chapter 01</span>
+
+                    <h1>The Early Era</h1>
+
+                    <p>
+                        Before the glamour and the spotlight, Slayyyter
+                        began creating music independently, developing
+                        a distinctive sound inspired by internet culture,
+                        Y2K aesthetics and electronic pop.
+                    </p>
+
+                    <div class="era-details">
+                        <span>Kirkwood, Missouri</span>
+                        <span>2018-2019</span>
+                    </div>
+
                 </div>
 
-                <div class="timeline-content">
+                <img src="early-era.jpg"
+                    alt="Slayyyter during her early era"
+                    class="era-image">
 
-                    <span class="timeline-label">
-                        Journey Begins
-                    </span>
+            </div>
 
-                    <h2>Bedroom Artist</h2>
+            <div class="era-timeline">
 
-                    <div class="timeline-body">
+                <!-- 2018 -->
 
-                        <p>
-                            Slayyyter began experimenting with
-                            music independently, developing her
-                            artistic identity and sharing her
-                            music with an emerging online audience.
-                        </p>
+                <div class="timeline-item">
 
-                        <img src="bedroom-artist.jpg"
+                    <h2 class="timeline-year">2018</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Journey Begins
+                        </span>
+
+                        <h2>Bedroom Artist</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                Slayyyter began experimenting with music
+                                independently, developing her artistic
+                                identity and sharing her music with an
+                                emerging online audience. Her debut single
+                                "BFF" introduced listeners to her
+                                nostalgic and playful sound.
+                            </p>
+
+                            <img src="bedroom-artist.jpg"
                             alt="Slayyyter's early career">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- 2019 -->
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2019</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Breakthrough
+                        </span>
+
+                        <h2>The Debut Mixtape</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                Following the success of singles such as
+                                "Mine" and "Daddy AF", Slayyyter released
+                                her self-titled debut mixtape on September
+                                17th, 2019. The project embraced early
+                                2000s pop culture and established her
+                                signature musical and visual identity.
+                            </p>
+
+                            <img src="mixtape.png"
+                                alt="Slayyyter's debut mixtape">
+
+                        </div>
 
                     </div>
 
@@ -129,12 +186,344 @@
 
             </div>
 
-        </div>
+        </article>
 
-    </article>
+        <!-- CHAPTER 02 - TROUBLED PARADISE -->
 
-</section>
+        <article id="troubled-paradise" class="era-chapter">
 
+            <div class="era-intro">
 
+                <div class="era-text">
+
+                    <span class="chapter-label">Chapter 02</span>
+
+                    <h1>Troubled Paradise</h1>
+
+                    <p>
+                        Entering a new chapter in her career, Slayyyter
+                        explored a more emotional and experimental side
+                        of her music. Colourful fantasy-inspired visuals
+                        accompanied songs about heartbreak, relationships
+                        and personal growth.
+                    </p>
+
+                    <div class="era-details">
+                        <span>Los Angeles, California</span>
+                        <span>2021</span>
+                    </div>
+
+                </div>
+
+                <img src="troubled-paradise.jpg"
+                alt="Slayyyter during the Troubled Paradise era"
+                class="era-image">
+
+            </div>
+
+            <div class="era-timeline">
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2021</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            New Direction
+                        </span>
+
+                        <h2>A Different Side of Slayyyter</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                The release of the title track
+                                "Troubled Paradise" introduced a more
+                                vulnerable side of Slayyyter. Combining
+                                emotional storytelling with electronic
+                                production, the song marked a development
+                                in her artistic direction.
+                            </p>
+
+                            <img src="paradise-single.jpg"
+                            alt="Troubled Paradise music video">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2021</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Debut Album
+                        </span>
+
+                        <h2>Welcome to Paradise</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                On June 11th, 2021, Slayyyter released
+                                her debut studio album, Troubled Paradise.
+                                Featuring twelve tracks, including
+                                "Clouds", "Cowboys" and "Self Destruct",
+                                the album showcased her versatility
+                                across different styles of electronic pop.
+                            </p>
+
+                            <img src="Cowboy-Slayyyter.jpg"
+                            alt="Cowboy Slayyyter">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- CHAPTER 03 - HOLLYWOOD ERA -->
+
+        <article id="hollywood-era" class="era-chapter">
+
+            <div class="era-intro">
+
+                <div class="era-text">
+
+                    <span class="chapter-label">Chapter 03</span>
+
+                    <h1>The Hollywood Era</h1>
+
+                    <p>
+                        Inspired by celebrity culture, vintage Hollywood
+                        glamour and the nightlife of Los Angeles,
+                        Slayyyter introduced a darker and more cinematic
+                        aesthetic through her second studio album,
+                        STARFUCKER.
+                    </p>
+
+                    <div class="era-details">
+                        <span>Hollywood, California</span>
+                        <span>2023</span>
+                    </div>
+
+                </div>
+
+                <img src="Starhugger.jpg"
+                    alt="Slayyyter during the Hollywood era"
+                    class="era-image">
+
+            </div>
+
+            <div class="era-timeline">
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2023</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Reinvention
+                        </span>
+
+                        <h2>Miss Belladonna</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                With the release of "Miss Belladonna",
+                                Slayyyter embraced a glamorous femme
+                                fatale persona. The dramatic vocals,
+                                electronic production and cinematic
+                                imagery helped establish the visual
+                                identity of her new era.
+                            </p>
+
+                            <img src="Belladonna.jpg"
+                                alt="Miss Belladonna promotional image">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2023</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Second Studio Album
+                        </span>
+
+                        <h2>STARHUGGER</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                STARHUGGER explored the excitement and
+                                darker realities of fame. Tracks such as
+                                "I Love Hollywood!" and "Out of Time"
+                                captured the pressures of celebrity
+                                culture through energetic synths and
+                                theatrical storytelling.
+                            </p>
+
+                            <img src="Ilovehollywood.jpg"
+                                alt="STARHUGGER era promotional artwork">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- CHAPTER 04 - WORST GIRL -->
+
+        <article id="worst-girl" class="era-chapter">
+
+            <div class="era-intro">
+
+                <div class="era-text">
+
+                    <span class="chapter-label">Chapter 04</span>
+
+                    <h1>WOR$T GIRL IN AMERICA</h1>
+
+                    <p>
+                        Slayyyter returned to her Midwestern roots,
+                        drawing inspiration from her teenage years,
+                        underground electronic music and internet
+                        culture. This era introduced a rebellious,
+                        energetic and deliberately chaotic identity.
+                    </p>
+
+                    <div class="era-details">
+                        <span>St. Louis, Missouri</span>
+                        <span>2026</span>
+                    </div>
+
+                </div>
+
+                <img src="worst girl in america.jpg"
+                    alt="Slayyyter during the Worst Girl era"
+                    class="era-image">
+
+            </div>
+
+            <div class="era-timeline">
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2026</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Third Studio Album
+                        </span>
+
+                        <h2>Back to Her Roots</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                WOR$T GIRL IN AMERICA revisited the
+                                musical influences of Slayyyter's
+                                teenage years. Distorted electronic
+                                production, dance-rock and nostalgic
+                                pop influences created a raw and
+                                energetic listening experience.
+                            </p>
+
+                            <img src="Worst.jpg"
+                                alt="Worst Girl in America artwork">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <h2 class="timeline-year">2026</h2>
+
+                    <div class="timeline-marker">
+                        <span>☆</span>
+                    </div>
+
+                    <div class="timeline-content">
+
+                        <span class="timeline-label">
+                            Companion Album
+                        </span>
+
+                        <h2>wor$t man in america</h2>
+
+                        <div class="timeline-body">
+
+                            <p>
+                                Later in 2026, Slayyyter expanded the
+                                world of WOR$T GIRL IN AMERICA with
+                                a companion project. Featuring new
+                                material, the album continued exploring
+                                the rebellious personality and electronic
+                                sound established throughout the era.
+                            </p>
+
+                            <img src="worstman.jpg"
+                            alt="Worst Man in America promotional image">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+    <script src="music-gallery.js"></script>
 
 </body>
+</html>
