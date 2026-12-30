@@ -537,6 +537,278 @@ ol, ul {
     border: 2px solid #21EBEC;
 }
 
+
+/******************************** MUSIC GALLERY ********************************/
+
+.music-gallery {
+    background: radial-gradient(
+        ellipse at 20% 30%,
+        #0a3333,
+        #042020 55%,
+        #000000 100%
+    );
+
+    color: white;
+    min-height: calc(100dvh - 4rem);
+
+    padding: 40px 5%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.era-navigation {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+
+    width: 100%;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+.era-tab {
+    position: relative;
+
+    background-color: #102929;
+    color: white;
+
+    padding: 15px 20px;
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.era-tab h2 {
+    font-size: 1.6rem;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.era-tab span {
+    font-size: 0.9rem;
+}
+
+.era-tab:hover,
+.era-tab.active {
+    background-color: #21EBEC;
+    color: black;
+}
+
+.era-tab.active::after {
+    content: "";
+
+    position: absolute;
+    top: 100%;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 12px solid #21EBEC;
+}
+
+
+.era-search {
+    display: flex;
+    justify-content: center;
+}
+
+.era-search input {
+    width: 100%;
+    max-width: 500px;
+
+    padding: 10px 20px;
+
+    border: 1px solid #537777;
+    border-radius: 30px;
+
+    background-color: #081919;
+    color: white;
+
+    font-family: inherit;
+    font-size: 1rem;
+
+    outline: none;
+
+    transition: border-color 0.3s ease;
+}
+
+.era-search input::placeholder {
+    color: #9ab4b4;
+}
+
+.era-search input:focus {
+    border-color: #21EBEC;
+}
+
+
+.era-chapter {
+    width: 100%;
+    max-width: 1200px;
+
+    margin-inline: auto;
+    scroll-margin-top: 90px;
+}
+
+.era-intro {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+
+    gap: 40px;
+
+    padding-block: 30px;
+
+    border-top: 1px solid #315454;
+    border-bottom: 1px solid #315454;
+}
+
+.chapter-label {
+    color: #21EBEC;
+    font-size: 0.85rem;
+
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.era-text h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-block: 10px 15px;
+}
+
+.era-text p {
+    color: #b8caca;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.era-image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.era-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    margin-top: 15px;
+
+    font-size: 0.9rem;
+    color: #21EBEC;
+}
+
+.era-timeline {
+    margin-top: 30px;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 100px 50px 1fr;
+    gap: 20px;
+}
+
+.timeline-year {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.timeline-marker {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+.timeline-marker::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+
+    width: 2px;
+
+    background-color: #21EBEC;
+    transform: translateX(-50%);
+}
+
+
+.timeline-marker span {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+    place-items: center;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    background-color: #21EBEC;
+    color: black;
+
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.timeline-content {
+    padding-bottom: 50px;
+}
+
+.timeline-label {
+    display: inline-block;
+
+    padding: 4px 12px;
+
+    background-color: #153e3e;
+    color: #21EBEC;
+
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.timeline-content h2 {
+    font-size: 2.2rem;
+    margin-block: 10px;
+}
+
+.timeline-body {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.timeline-body p {
+    color: #b8caca;
+    font-size: 1.1rem;
+}
+
+.timeline-body img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+
 /******************************** PAGE TRANSITIONS ********************************/
 
 @view-transition {
