@@ -807,7 +807,192 @@ ol, ul {
     border-radius: 20px;
 }
 
+/******************************** DISCOGRAPHY ********************************/
 
+.discography {
+    padding-block: 4rem;
+}
+
+.discography-header {
+    margin-bottom: 1.5rem;
+}
+
+.discography-header h1 {
+    font-size: 4rem;
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.1;
+
+    color: #FFFFFF;
+
+    margin-bottom: 0.5rem;
+}
+
+.discography-header p {
+    font-size: 1.2rem;
+    color: #b8caca;
+}
+
+
+.discography-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-bottom: 2.5rem;
+}
+
+.discography-filters input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.discography-filters label {
+    display: inline-block;
+
+    min-width: 140px;
+    padding: 8px 20px;
+
+    background-color: #202b35;
+    color: #FFFFFF;
+
+    border-radius: 50px;
+
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.discography-filters label:hover {
+    background-color: #FF0000;
+    color: #FFFFFF;
+}
+
+.discography-filters input:checked + label {
+    background-color: #21EBEC;
+    color: #000000;
+}
+
+.discography-filters input:focus-visible + label {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+
+.discography-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    column-gap: 20px;
+    row-gap: 35px;
+}
+
+.release {
+    min-width: 0;
+
+    transition: transform 0.3s ease;
+}
+
+.release img {
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+    background-color: #202b35;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.release h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.1;
+
+    color: #FFFFFF;
+
+    margin-top: 12px;
+    margin-bottom: 4px;
+
+    transition: color 0.3s ease;
+}
+
+.release p {
+    font-size: 1rem;
+    color: #21EBEC;
+}
+
+
+
+.release:hover {
+    transform: translateY(-8px);
+}
+
+.release:hover img {
+    box-shadow: 0 0 25px #21ebec55;
+}
+
+.release:hover h2 {
+    color: #21EBEC;
+}
+
+
+.discography:has(#albums:checked) .single {
+    display: none;
+}
+
+.discography:has(#singles:checked) .album {
+    display: none;
+}
+
+
+@media (max-width: 800px) {
+
+    .discography-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .discography-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 15px;
+    }
+
+    .discography-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .discography-filters {
+        gap: 8px;
+    }
+
+    .discography-filters label {
+        min-width: 0;
+        padding: 8px 12px;
+        font-size: 0.75rem;
+    }
+
+    .release h2 {
+        font-size: 1.1rem;
+    }
+
+}
 
 /******************************** PAGE TRANSITIONS ********************************/
 
